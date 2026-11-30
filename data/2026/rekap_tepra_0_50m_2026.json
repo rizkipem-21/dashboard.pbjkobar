@@ -274,18 +274,18 @@
   {
     "Satuan Kerja": "DINAS PENDIDIKAN DAN KEBUDAYAAN - 1.01.2.22.0.00.01.0000",
     "Data Laporan_Paket": 263,
-    "Data Laporan_Pagu": 2304151344.0,
-    "Pemilihan_Paket": 76,
-    "Pemilihan_Pagu": 788342183.0,
-    "Hasil_Paket": 76,
-    "Hasil_Pagu": 753063977.0,
+    "Data Laporan_Pagu": 2300906367.0,
+    "Pemilihan_Paket": 77,
+    "Pemilihan_Pagu": 790704683.0,
+    "Hasil_Paket": 77,
+    "Hasil_Pagu": 755339477.0,
     "Kontrak_Paket": 42,
     "Kontrak_Pagu": 512367617.0,
     "SerahTerima_Paket": 35,
     "SerahTerima_Pagu": 379083675.0,
-    "Belum_Paket": 187,
-    "Belum_Pagu": 1515809161.0,
-    "Progres_Persen": 28.9
+    "Belum_Paket": 186,
+    "Belum_Pagu": 1510201684.0,
+    "Progres_Persen": 29.3
   },
   {
     "Satuan Kerja": "DINAS PERHUBUNGAN - 2.15.0.00.0.00.01.0000",
@@ -673,8 +673,8 @@
   },
   {
     "Satuan Kerja": "PUSKESMAS MADUREJO - 1.02.0.00.0.00.01.0005",
-    "Data Laporan_Paket": 14,
-    "Data Laporan_Pagu": 138079030.0,
+    "Data Laporan_Paket": 38,
+    "Data Laporan_Pagu": 643459639.0,
     "Pemilihan_Paket": 0,
     "Pemilihan_Pagu": 0.0,
     "Hasil_Paket": 0,
@@ -683,8 +683,8 @@
     "Kontrak_Pagu": 0.0,
     "SerahTerima_Paket": 0,
     "SerahTerima_Pagu": 0.0,
-    "Belum_Paket": 14,
-    "Belum_Pagu": 138079030.0,
+    "Belum_Paket": 38,
+    "Belum_Pagu": 643459639.0,
     "Progres_Persen": 0.0
   },
   {
@@ -705,8 +705,8 @@
   },
   {
     "Satuan Kerja": "PUSKESMAS NATAI PELINGKAU - 1.02.0.00.0.00.01.0007",
-    "Data Laporan_Paket": 37,
-    "Data Laporan_Pagu": 409741177.0,
+    "Data Laporan_Paket": 42,
+    "Data Laporan_Pagu": 540686977.0,
     "Pemilihan_Paket": 0,
     "Pemilihan_Pagu": 0.0,
     "Hasil_Paket": 0,
@@ -715,8 +715,8 @@
     "Kontrak_Pagu": 0.0,
     "SerahTerima_Paket": 0,
     "SerahTerima_Pagu": 0.0,
-    "Belum_Paket": 37,
-    "Belum_Pagu": 409741177.0,
+    "Belum_Paket": 42,
+    "Belum_Pagu": 540686977.0,
     "Progres_Persen": 0.0
   },
   {
@@ -801,8 +801,8 @@
   },
   {
     "Satuan Kerja": "PUSKESMAS SEMANGGANG - 1.02.0.00.0.00.01.0015",
-    "Data Laporan_Paket": 36,
-    "Data Laporan_Pagu": 325146447.0,
+    "Data Laporan_Paket": 37,
+    "Data Laporan_Pagu": 325141947.0,
     "Pemilihan_Paket": 0,
     "Pemilihan_Pagu": 0.0,
     "Hasil_Paket": 0,
@@ -811,8 +811,8 @@
     "Kontrak_Pagu": 0.0,
     "SerahTerima_Paket": 0,
     "SerahTerima_Pagu": 0.0,
-    "Belum_Paket": 36,
-    "Belum_Pagu": 325146447.0,
+    "Belum_Paket": 37,
+    "Belum_Pagu": 325141947.0,
     "Progres_Persen": 0.0
   },
   {
@@ -929,18 +929,18 @@
   },
   {
     "Satuan Kerja": "TOTAL KESELURUHAN",
-    "Data Laporan_Paket": 3957,
-    "Data Laporan_Pagu": 35062395172.0,
-    "Pemilihan_Paket": 948,
-    "Pemilihan_Pagu": 10647955489.0,
-    "Hasil_Paket": 948,
-    "Hasil_Pagu": 9910919662.0,
+    "Data Laporan_Paket": 3987,
+    "Data Laporan_Pagu": 35695472104.0,
+    "Pemilihan_Paket": 949,
+    "Pemilihan_Pagu": 10650317989.0,
+    "Hasil_Paket": 949,
+    "Hasil_Pagu": 9913195162.0,
     "Kontrak_Paket": 839,
     "Kontrak_Pagu": 8046162387.0,
     "SerahTerima_Paket": 515,
     "SerahTerima_Pagu": 4064732732.0,
-    "Belum_Paket": 3009,
-    "Belum_Pagu": 24414439683.0,
-    "Progres_Persen": 24.0
+    "Belum_Paket": 3038,
+    "Belum_Pagu": 25045154115.0,
+    "Progres_Persen": 23.8
   }
 ]

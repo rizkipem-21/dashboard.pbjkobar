@@ -314,15 +314,15 @@
   {
     "Satuan Kerja": "Dinas Perpustakaan dan Kearsipan - 2.23.2.24.0.00.01.0000",
     "Pagu Program": 700569391.0,
-    "Pagu Pengadaan": 535177290.0,
+    "Pagu Pengadaan": 535177291.0,
     "Paket Penyedia": 95.0,
     "RUP Penyedia": 535177291.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
     "Total Paket Terumumkan": 95.0,
     "Total RUP Terumumkan": 535177291.0,
-    "Selisih RUP Terumumkan": 1.0,
-    "Persentase": 100.00000018685398
+    "Selisih RUP Terumumkan": 0.0,
+    "Persentase": 100.0
   },
   {
     "Satuan Kerja": "Dinas Pertanian - 3.27.0.00.0.00.01.0000",
@@ -822,14 +822,14 @@
     "Satuan Kerja": "Puskesmas Madurejo - 1.02.0.00.0.00.01.0005",
     "Pagu Program": 3134258300.0,
     "Pagu Pengadaan": 373421530.0,
-    "Paket Penyedia": 17.0,
-    "RUP Penyedia": 373421530.0,
+    "Paket Penyedia": 40.0,
+    "RUP Penyedia": 827413639.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
-    "Total Paket Terumumkan": 17.0,
-    "Total RUP Terumumkan": 373421530.0,
-    "Selisih RUP Terumumkan": 0.0,
-    "Persentase": 100.0
+    "Total Paket Terumumkan": 40.0,
+    "Total RUP Terumumkan": 827413639.0,
+    "Selisih RUP Terumumkan": 453992109.0,
+    "Persentase": 221.57630787919484
   },
   {
     "Satuan Kerja": "Puskesmas Mendawai - 1.02.0.00.0.00.01.0006",
@@ -847,15 +847,15 @@
   {
     "Satuan Kerja": "Puskesmas Natai Pelingkau - 1.02.0.00.0.00.01.0007",
     "Pagu Program": 2596583301.0,
-    "Pagu Pengadaan": 803395477.0,
-    "Paket Penyedia": 40.0,
-    "RUP Penyedia": 614570477.0,
-    "Paket Swakelola": 1.0,
+    "Pagu Pengadaan": 797234477.0,
+    "Paket Penyedia": 45.0,
+    "RUP Penyedia": 602634477.0,
+    "Paket Swakelola": 2.0,
     "RUP Swakelola": 194600000.0,
-    "Total Paket Terumumkan": 41.0,
-    "Total RUP Terumumkan": 809170477.0,
-    "Selisih RUP Terumumkan": 5775000.0,
-    "Persentase": 100.71882406178894
+    "Total Paket Terumumkan": 47.0,
+    "Total RUP Terumumkan": 797234477.0,
+    "Selisih RUP Terumumkan": 0.0,
+    "Persentase": 100.0
   },
   {
     "Satuan Kerja": "Puskesmas Pandu Sanjaya - 1.02.0.00.0.00.01.0014",
@@ -926,14 +926,14 @@
     "Satuan Kerja": "Puskesmas Semanggang - 1.02.0.00.0.00.01.0015",
     "Pagu Program": 2520255100.0,
     "Pagu Pengadaan": 630952250.0,
-    "Paket Penyedia": 41.0,
-    "RUP Penyedia": 650599250.0,
+    "Paket Penyedia": 42.0,
+    "RUP Penyedia": 650594750.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
-    "Total Paket Terumumkan": 41.0,
-    "Total RUP Terumumkan": 650599250.0,
-    "Selisih RUP Terumumkan": 19647000.0,
-    "Persentase": 103.11386479721722
+    "Total Paket Terumumkan": 42.0,
+    "Total RUP Terumumkan": 650594750.0,
+    "Selisih RUP Terumumkan": 19642500.0,
+    "Persentase": 103.11315158952203
   },
   {
     "Satuan Kerja": "Puskesmas Sungai Rangit - 1.02.0.00.0.00.01.0012",
