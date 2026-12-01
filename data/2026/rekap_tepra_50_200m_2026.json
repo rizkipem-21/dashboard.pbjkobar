@@ -371,17 +371,17 @@
     "Satuan Kerja": "DINAS PERUMAHAN RAKYAT, KAWASAN PEMUKIMAN DAN PERTANAHAN - 1.04.2.10.0.00.01.0000",
     "Data Laporan_Paket": 213,
     "Data Laporan_Pagu": 28217235398.0,
-    "Pemilihan_Paket": 176,
-    "Pemilihan_Pagu": 23637327678.0,
-    "Hasil_Paket": 176,
-    "Hasil_Pagu": 23566943625.0,
+    "Pemilihan_Paket": 175,
+    "Pemilihan_Pagu": 23567530878.0,
+    "Hasil_Paket": 175,
+    "Hasil_Pagu": 23497213425.0,
     "Kontrak_Paket": 160,
     "Kontrak_Pagu": 21922956855.0,
     "SerahTerima_Paket": 84,
     "SerahTerima_Pagu": 12727361645.0,
-    "Belum_Paket": 37,
-    "Belum_Pagu": 4579907720.0,
-    "Progres_Persen": 82.6
+    "Belum_Paket": 38,
+    "Belum_Pagu": 4649704520.0,
+    "Progres_Persen": 82.2
   },
   {
     "Satuan Kerja": "DINAS SOSIAL - 1.06.0.00.0.00.01.0000",
@@ -865,19 +865,19 @@
   },
   {
     "Satuan Kerja": "RUMAH SAKIT UMUM DAERAH SULTAN IMANUDDIN - 1.02.0.00.0.00.01.0001",
-    "Data Laporan_Paket": 31,
-    "Data Laporan_Pagu": 3366887490.0,
-    "Pemilihan_Paket": 4,
-    "Pemilihan_Pagu": 268572500.0,
-    "Hasil_Paket": 4,
-    "Hasil_Pagu": 218241015.0,
+    "Data Laporan_Paket": 32,
+    "Data Laporan_Pagu": 3553887490.0,
+    "Pemilihan_Paket": 5,
+    "Pemilihan_Pagu": 455572500.0,
+    "Hasil_Paket": 5,
+    "Hasil_Pagu": 404931915.0,
     "Kontrak_Paket": 4,
     "Kontrak_Pagu": 218241015.0,
     "SerahTerima_Paket": 0,
     "SerahTerima_Pagu": 0.0,
     "Belum_Paket": 27,
     "Belum_Pagu": 3098314990.0,
-    "Progres_Persen": 12.9
+    "Progres_Persen": 15.6
   },
   {
     "Satuan Kerja": "SATUAN POLISI PAMONG PRAJA - 1.05.0.00.0.00.01.0000",
@@ -897,8 +897,8 @@
   },
   {
     "Satuan Kerja": "SEKRETARIAT DAERAH - 4.01.0.00.0.00.01.0000",
-    "Data Laporan_Paket": 31,
-    "Data Laporan_Pagu": 3532759729.0,
+    "Data Laporan_Paket": 30,
+    "Data Laporan_Pagu": 3333873259.0,
     "Pemilihan_Paket": 9,
     "Pemilihan_Pagu": 1103679547.0,
     "Hasil_Paket": 9,
@@ -907,9 +907,9 @@
     "Kontrak_Pagu": 1089517525.0,
     "SerahTerima_Paket": 1,
     "SerahTerima_Pagu": 91379200.0,
-    "Belum_Paket": 22,
-    "Belum_Pagu": 2429080182.0,
-    "Progres_Persen": 29.0
+    "Belum_Paket": 21,
+    "Belum_Pagu": 2230193712.0,
+    "Progres_Persen": 30.0
   },
   {
     "Satuan Kerja": "SEKRETARIAT DPRD - 4.02.0.00.0.00.01.0000",
@@ -930,17 +930,17 @@
   {
     "Satuan Kerja": "TOTAL KESELURUHAN",
     "Data Laporan_Paket": 907,
-    "Data Laporan_Pagu": 107006774770.0,
+    "Data Laporan_Pagu": 106994888300.0,
     "Pemilihan_Paket": 577,
-    "Pemilihan_Pagu": 71987742156.0,
+    "Pemilihan_Pagu": 72104945356.0,
     "Hasil_Paket": 577,
-    "Hasil_Pagu": 69296052536.0,
+    "Hasil_Pagu": 69413013236.0,
     "Kontrak_Paket": 464,
     "Kontrak_Pagu": 55654107069.0,
     "SerahTerima_Paket": 190,
     "SerahTerima_Pagu": 23142345596.0,
     "Belum_Paket": 330,
-    "Belum_Pagu": 35019032614.0,
+    "Belum_Pagu": 34889942944.0,
     "Progres_Persen": 63.6
   }
 ]
