@@ -433,8 +433,8 @@
   },
   {
     "Satuan Kerja": "INSTALASI FARMASI - 1.02.0.00.0.00.01.0022",
-    "Data Laporan_Paket": 21,
-    "Data Laporan_Pagu": 30409093625.0,
+    "Data Laporan_Paket": 23,
+    "Data Laporan_Pagu": 32557123025.0,
     "Pemilihan_Paket": 21,
     "Pemilihan_Pagu": 30409093625.0,
     "Hasil_Paket": 21,
@@ -443,9 +443,9 @@
     "Kontrak_Pagu": 524601299.0,
     "SerahTerima_Paket": 8,
     "SerahTerima_Pagu": 288634567.0,
-    "Belum_Paket": 0,
-    "Belum_Pagu": 0.0,
-    "Progres_Persen": 100.0
+    "Belum_Paket": 2,
+    "Belum_Pagu": 2148029400.0,
+    "Progres_Persen": 91.3
   },
   {
     "Satuan Kerja": "KECAMATAN ARUT SELATAN - 7.01.0.00.0.00.02.0000",
@@ -929,8 +929,8 @@
   },
   {
     "Satuan Kerja": "TOTAL KESELURUHAN",
-    "Data Laporan_Paket": 240,
-    "Data Laporan_Pagu": 185705867522.0,
+    "Data Laporan_Paket": 242,
+    "Data Laporan_Pagu": 187853896922.0,
     "Pemilihan_Paket": 170,
     "Pemilihan_Pagu": 150059735084.0,
     "Hasil_Paket": 170,
@@ -939,8 +939,8 @@
     "Kontrak_Pagu": 55515689955.0,
     "SerahTerima_Paket": 66,
     "SerahTerima_Pagu": 15646896911.0,
-    "Belum_Paket": 70,
-    "Belum_Pagu": 35646132438.0,
-    "Progres_Persen": 70.8
+    "Belum_Paket": 72,
+    "Belum_Pagu": 37794161838.0,
+    "Progres_Persen": 70.2
   }
 ]
