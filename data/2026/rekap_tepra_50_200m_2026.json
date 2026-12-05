@@ -49,8 +49,8 @@
   },
   {
     "Satuan Kerja": "BADAN PENANGGULANGAN BENCANA DAERAH - 1.05.0.00.0.00.02.0000",
-    "Data Laporan_Paket": 8,
-    "Data Laporan_Pagu": 814763597.0,
+    "Data Laporan_Paket": 14,
+    "Data Laporan_Pagu": 1674263597.0,
     "Pemilihan_Paket": 5,
     "Pemilihan_Pagu": 525355497.0,
     "Hasil_Paket": 5,
@@ -59,9 +59,9 @@
     "Kontrak_Pagu": 293800798.0,
     "SerahTerima_Paket": 1,
     "SerahTerima_Pagu": 57714450.0,
-    "Belum_Paket": 3,
-    "Belum_Pagu": 289408100.0,
-    "Progres_Persen": 62.5
+    "Belum_Paket": 9,
+    "Belum_Pagu": 1148908100.0,
+    "Progres_Persen": 35.7
   },
   {
     "Satuan Kerja": "BADAN PENDAPATAN DAERAH - 5.02.0.00.0.00.02.0000",
@@ -113,8 +113,8 @@
   },
   {
     "Satuan Kerja": "DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL - 2.12.0.00.0.00.01.0000",
-    "Data Laporan_Paket": 4,
-    "Data Laporan_Pagu": 323734637.0,
+    "Data Laporan_Paket": 3,
+    "Data Laporan_Pagu": 218839637.0,
     "Pemilihan_Paket": 1,
     "Pemilihan_Pagu": 54773006.0,
     "Hasil_Paket": 1,
@@ -123,25 +123,25 @@
     "Kontrak_Pagu": 49345050.0,
     "SerahTerima_Paket": 1,
     "SerahTerima_Pagu": 49345050.0,
-    "Belum_Paket": 3,
-    "Belum_Pagu": 268961631.0,
-    "Progres_Persen": 25.0
+    "Belum_Paket": 2,
+    "Belum_Pagu": 164066631.0,
+    "Progres_Persen": 33.3
   },
   {
     "Satuan Kerja": "DINAS KESEHATAN - 1.02.0.00.0.00.01.0000",
     "Data Laporan_Paket": 21,
     "Data Laporan_Pagu": 1901525942.0,
-    "Pemilihan_Paket": 12,
-    "Pemilihan_Pagu": 1150234836.0,
-    "Hasil_Paket": 12,
-    "Hasil_Pagu": 797500642.0,
-    "Kontrak_Paket": 12,
-    "Kontrak_Pagu": 797500642.0,
+    "Pemilihan_Paket": 11,
+    "Pemilihan_Pagu": 1085234836.0,
+    "Hasil_Paket": 11,
+    "Hasil_Pagu": 756288562.0,
+    "Kontrak_Paket": 11,
+    "Kontrak_Pagu": 756288562.0,
     "SerahTerima_Paket": 7,
     "SerahTerima_Pagu": 389468972.0,
-    "Belum_Paket": 9,
-    "Belum_Pagu": 751291106.0,
-    "Progres_Persen": 57.1
+    "Belum_Paket": 10,
+    "Belum_Pagu": 816291106.0,
+    "Progres_Persen": 52.4
   },
   {
     "Satuan Kerja": "DINAS KOMUNIKASI, INFORMATIKA, STATISTIK DAN PERSANDIAN - 2.16.2.20.2.21.01.0000",
@@ -929,18 +929,18 @@
   },
   {
     "Satuan Kerja": "TOTAL KESELURUHAN",
-    "Data Laporan_Paket": 909,
-    "Data Laporan_Pagu": 107210720730.0,
-    "Pemilihan_Paket": 578,
-    "Pemilihan_Pagu": 72166832624.0,
-    "Hasil_Paket": 578,
-    "Hasil_Pagu": 69418062040.0,
-    "Kontrak_Paket": 465,
-    "Kontrak_Pagu": 55687055723.0,
+    "Data Laporan_Paket": 914,
+    "Data Laporan_Pagu": 107965325730.0,
+    "Pemilihan_Paket": 577,
+    "Pemilihan_Pagu": 72101832624.0,
+    "Hasil_Paket": 577,
+    "Hasil_Pagu": 69376849960.0,
+    "Kontrak_Paket": 464,
+    "Kontrak_Pagu": 55645843643.0,
     "SerahTerima_Paket": 196,
     "SerahTerima_Pagu": 23616844733.0,
-    "Belum_Paket": 331,
-    "Belum_Pagu": 35043888106.0,
-    "Progres_Persen": 63.6
+    "Belum_Paket": 337,
+    "Belum_Pagu": 35863493106.0,
+    "Progres_Persen": 63.1
   }
 ]

@@ -49,19 +49,19 @@
   },
   {
     "Satuan Kerja": "BADAN PENANGGULANGAN BENCANA DAERAH - 1.05.0.00.0.00.02.0000",
-    "Data Laporan_Paket": 78,
-    "Data Laporan_Pagu": 406927419.0,
-    "Pemilihan_Paket": 18,
-    "Pemilihan_Pagu": 122166200.0,
-    "Hasil_Paket": 18,
-    "Hasil_Pagu": 90241853.0,
-    "Kontrak_Paket": 18,
-    "Kontrak_Pagu": 90241853.0,
+    "Data Laporan_Paket": 79,
+    "Data Laporan_Pagu": 448507419.0,
+    "Pemilihan_Paket": 19,
+    "Pemilihan_Pagu": 137411916.0,
+    "Hasil_Paket": 19,
+    "Hasil_Pagu": 105458253.0,
+    "Kontrak_Paket": 19,
+    "Kontrak_Pagu": 105458253.0,
     "SerahTerima_Paket": 9,
     "SerahTerima_Pagu": 22636263.0,
     "Belum_Paket": 60,
-    "Belum_Pagu": 284761219.0,
-    "Progres_Persen": 23.1
+    "Belum_Pagu": 311095503.0,
+    "Progres_Persen": 24.1
   },
   {
     "Satuan Kerja": "BADAN PENDAPATAN DAERAH - 5.02.0.00.0.00.02.0000",
@@ -401,8 +401,8 @@
   },
   {
     "Satuan Kerja": "DINAS TENAGA KERJA DAN TRANSMIGRASI - 2.07.3.32.0.00.01.0000",
-    "Data Laporan_Paket": 78,
-    "Data Laporan_Pagu": 407854556.0,
+    "Data Laporan_Paket": 77,
+    "Data Laporan_Pagu": 381156056.0,
     "Pemilihan_Paket": 6,
     "Pemilihan_Pagu": 73983300.0,
     "Hasil_Paket": 6,
@@ -411,9 +411,9 @@
     "Kontrak_Pagu": 73788167.0,
     "SerahTerima_Paket": 2,
     "SerahTerima_Pagu": 9085661.0,
-    "Belum_Paket": 72,
-    "Belum_Pagu": 333871256.0,
-    "Progres_Persen": 7.7
+    "Belum_Paket": 71,
+    "Belum_Pagu": 307172756.0,
+    "Progres_Persen": 7.8
   },
   {
     "Satuan Kerja": "INSPEKTORAT DAERAH - 6.01.0.00.0.00.01.0000",
@@ -930,17 +930,17 @@
   {
     "Satuan Kerja": "TOTAL KESELURUHAN",
     "Data Laporan_Paket": 3988,
-    "Data Laporan_Pagu": 35701079581.0,
-    "Pemilihan_Paket": 960,
-    "Pemilihan_Pagu": 10720314373.0,
-    "Hasil_Paket": 960,
-    "Hasil_Pagu": 9983687222.0,
-    "Kontrak_Paket": 851,
-    "Kontrak_Pagu": 8128881577.0,
+    "Data Laporan_Pagu": 35715961081.0,
+    "Pemilihan_Paket": 961,
+    "Pemilihan_Pagu": 10735560089.0,
+    "Hasil_Paket": 961,
+    "Hasil_Pagu": 9998903622.0,
+    "Kontrak_Paket": 852,
+    "Kontrak_Pagu": 8144097977.0,
     "SerahTerima_Paket": 532,
     "SerahTerima_Pagu": 4304979102.0,
-    "Belum_Paket": 3028,
-    "Belum_Pagu": 24980765208.0,
+    "Belum_Paket": 3027,
+    "Belum_Pagu": 24980400992.0,
     "Progres_Persen": 24.1
   }
 ]
