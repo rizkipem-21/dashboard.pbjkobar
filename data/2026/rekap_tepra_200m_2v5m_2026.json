@@ -50,7 +50,7 @@
   {
     "Satuan Kerja": "BADAN PENANGGULANGAN BENCANA DAERAH - 1.05.0.00.0.00.02.0000",
     "Data Laporan_Paket": 2,
-    "Data Laporan_Pagu": 663519222.0,
+    "Data Laporan_Pagu": 720759222.0,
     "Pemilihan_Paket": 0,
     "Pemilihan_Pagu": 0.0,
     "Hasil_Paket": 0,
@@ -60,7 +60,7 @@
     "SerahTerima_Paket": 0,
     "SerahTerima_Pagu": 0.0,
     "Belum_Paket": 2,
-    "Belum_Pagu": 663519222.0,
+    "Belum_Pagu": 720759222.0,
     "Progres_Persen": 0.0
   },
   {
@@ -930,7 +930,7 @@
   {
     "Satuan Kerja": "TOTAL KESELURUHAN",
     "Data Laporan_Paket": 244,
-    "Data Laporan_Pagu": 188248799922.0,
+    "Data Laporan_Pagu": 188306039922.0,
     "Pemilihan_Paket": 173,
     "Pemilihan_Pagu": 152449937484.0,
     "Hasil_Paket": 173,
@@ -940,7 +940,7 @@
     "SerahTerima_Paket": 66,
     "SerahTerima_Pagu": 15646896911.0,
     "Belum_Paket": 71,
-    "Belum_Pagu": 35798862438.0,
+    "Belum_Pagu": 35856102438.0,
     "Progres_Persen": 70.9
   }
 ]
