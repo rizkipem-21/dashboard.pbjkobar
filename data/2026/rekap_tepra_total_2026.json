@@ -65,8 +65,8 @@
   },
   {
     "Satuan Kerja": "BADAN PENDAPATAN DAERAH - 5.02.0.00.0.00.02.0000",
-    "Data Laporan_Paket": 103,
-    "Data Laporan_Pagu": 3525770642.0,
+    "Data Laporan_Paket": 100,
+    "Data Laporan_Pagu": 3475565897.0,
     "Pemilihan_Paket": 18,
     "Pemilihan_Pagu": 1609871713.0,
     "Hasil_Paket": 18,
@@ -75,9 +75,9 @@
     "Kontrak_Pagu": 1427547470.0,
     "SerahTerima_Paket": 12,
     "SerahTerima_Pagu": 1046382470.0,
-    "Belum_Paket": 85,
-    "Belum_Pagu": 1915898929.0,
-    "Progres_Persen": 17.5
+    "Belum_Paket": 82,
+    "Belum_Pagu": 1865694184.0,
+    "Progres_Persen": 18.0
   },
   {
     "Satuan Kerja": "BADAN PERENCANAAN PEMBANGUNAN, RISET DAN INOVASI DAERAH - 5.01.5.05.0.00.01.0000",
@@ -201,8 +201,8 @@
     "Hasil_Pagu": 95114812137.0,
     "Kontrak_Paket": 140,
     "Kontrak_Pagu": 50107224239.0,
-    "SerahTerima_Paket": 9,
-    "SerahTerima_Pagu": 957212363.0,
+    "SerahTerima_Paket": 11,
+    "SerahTerima_Pagu": 1253007383.0,
     "Belum_Paket": 129,
     "Belum_Pagu": 14165269489.0,
     "Progres_Persen": 67.6
@@ -449,8 +449,8 @@
   },
   {
     "Satuan Kerja": "KECAMATAN ARUT SELATAN - 7.01.0.00.0.00.02.0000",
-    "Data Laporan_Paket": 179,
-    "Data Laporan_Pagu": 4823156102.0,
+    "Data Laporan_Paket": 178,
+    "Data Laporan_Pagu": 4797056102.0,
     "Pemilihan_Paket": 24,
     "Pemilihan_Pagu": 629831952.0,
     "Hasil_Paket": 24,
@@ -459,9 +459,9 @@
     "Kontrak_Pagu": 394758458.0,
     "SerahTerima_Paket": 14,
     "SerahTerima_Pagu": 75097128.0,
-    "Belum_Paket": 155,
-    "Belum_Pagu": 4193324150.0,
-    "Progres_Persen": 13.4
+    "Belum_Paket": 154,
+    "Belum_Pagu": 4167224150.0,
+    "Progres_Persen": 13.5
   },
   {
     "Satuan Kerja": "KECAMATAN ARUT UTARA - 7.01.0.00.0.00.04.0000",
@@ -993,18 +993,18 @@
   },
   {
     "Satuan Kerja": "TOTAL KESELURUHAN",
-    "Data Laporan_Paket": 5207,
-    "Data Laporan_Pagu": 635688513241.0,
+    "Data Laporan_Paket": 5203,
+    "Data Laporan_Pagu": 635612208496.0,
     "Pemilihan_Paket": 1806,
     "Pemilihan_Pagu": 448909068953.0,
     "Hasil_Paket": 1806,
     "Hasil_Pagu": 218151831243.0,
     "Kontrak_Paket": 1548,
     "Kontrak_Pagu": 164196903995.0,
-    "SerahTerima_Paket": 820,
-    "SerahTerima_Pagu": 45104185891.0,
-    "Belum_Paket": 3401,
-    "Belum_Pagu": 186779444288.0,
+    "SerahTerima_Paket": 822,
+    "SerahTerima_Pagu": 45399980911.0,
+    "Belum_Paket": 3397,
+    "Belum_Pagu": 186703139543.0,
     "Progres_Persen": 34.7
   }
 ]

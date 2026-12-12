@@ -65,8 +65,8 @@
   },
   {
     "Satuan Kerja": "BADAN PENDAPATAN DAERAH - 5.02.0.00.0.00.02.0000",
-    "Data Laporan_Paket": 86,
-    "Data Laporan_Pagu": 908915583.0,
+    "Data Laporan_Paket": 83,
+    "Data Laporan_Pagu": 858710838.0,
     "Pemilihan_Paket": 7,
     "Pemilihan_Pagu": 180566910.0,
     "Hasil_Paket": 7,
@@ -75,9 +75,9 @@
     "Kontrak_Pagu": 164526300.0,
     "SerahTerima_Paket": 4,
     "SerahTerima_Pagu": 126018300.0,
-    "Belum_Paket": 79,
-    "Belum_Pagu": 728348673.0,
-    "Progres_Persen": 8.1
+    "Belum_Paket": 76,
+    "Belum_Pagu": 678143928.0,
+    "Progres_Persen": 8.4
   },
   {
     "Satuan Kerja": "BADAN PERENCANAAN PEMBANGUNAN, RISET DAN INOVASI DAERAH - 5.01.5.05.0.00.01.0000",
@@ -449,8 +449,8 @@
   },
   {
     "Satuan Kerja": "KECAMATAN ARUT SELATAN - 7.01.0.00.0.00.02.0000",
-    "Data Laporan_Paket": 166,
-    "Data Laporan_Pagu": 1100770761.0,
+    "Data Laporan_Paket": 165,
+    "Data Laporan_Pagu": 1074670761.0,
     "Pemilihan_Paket": 18,
     "Pemilihan_Pagu": 158501351.0,
     "Hasil_Paket": 18,
@@ -459,9 +459,9 @@
     "Kontrak_Pagu": 85142628.0,
     "SerahTerima_Paket": 14,
     "SerahTerima_Pagu": 75097128.0,
-    "Belum_Paket": 148,
-    "Belum_Pagu": 942269410.0,
-    "Progres_Persen": 10.8
+    "Belum_Paket": 147,
+    "Belum_Pagu": 916169410.0,
+    "Progres_Persen": 10.9
   },
   {
     "Satuan Kerja": "KECAMATAN ARUT UTARA - 7.01.0.00.0.00.04.0000",
@@ -993,8 +993,8 @@
   },
   {
     "Satuan Kerja": "TOTAL KESELURUHAN",
-    "Data Laporan_Paket": 3985,
-    "Data Laporan_Pagu": 35668189321.0,
+    "Data Laporan_Paket": 3981,
+    "Data Laporan_Pagu": 35591884576.0,
     "Pemilihan_Paket": 994,
     "Pemilihan_Pagu": 10920259006.0,
     "Hasil_Paket": 994,
@@ -1003,8 +1003,8 @@
     "Kontrak_Pagu": 8362875228.0,
     "SerahTerima_Paket": 548,
     "SerahTerima_Pagu": 4435201352.0,
-    "Belum_Paket": 2991,
-    "Belum_Pagu": 24747930315.0,
-    "Progres_Persen": 24.9
+    "Belum_Paket": 2987,
+    "Belum_Pagu": 24671625570.0,
+    "Progres_Persen": 25.0
   }
 ]
