@@ -41,15 +41,15 @@
   {
     "Satuan Kerja": "Badan Penanggulangan Bencana Daerah - 1.05.0.00.0.00.02.0000",
     "Pagu Program": 2833803842.0,
-    "Pagu Pengadaan": 2833803842.0,
+    "Pagu Pengadaan": 2839293938.0,
     "Paket Penyedia": 94.0,
     "RUP Penyedia": 2839293938.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
     "Total Paket Terumumkan": 94.0,
     "Total RUP Terumumkan": 2839293938.0,
-    "Selisih RUP Terumumkan": 5490096.0,
-    "Persentase": 100.19373592196577
+    "Selisih RUP Terumumkan": 0.0,
+    "Persentase": 100.0
   },
   {
     "Satuan Kerja": "Badan Pendapatan Daerah - 5.02.0.00.0.00.02.0000",
@@ -405,15 +405,15 @@
   {
     "Satuan Kerja": "Kecamatan Arut Selatan - 7.01.0.00.0.00.02.0000",
     "Pagu Program": 6674652577.0,
-    "Pagu Pengadaan": 17113957999.0,
+    "Pagu Pengadaan": 4655650577.0,
     "Paket Penyedia": 178.0,
     "RUP Penyedia": 4515790577.0,
     "Paket Swakelola": 4.0,
     "RUP Swakelola": 139860000.0,
     "Total Paket Terumumkan": 182.0,
     "Total RUP Terumumkan": 4655650577.0,
-    "Selisih RUP Terumumkan": -12458307422.0,
-    "Persentase": 27.20382144955619
+    "Selisih RUP Terumumkan": 0.0,
+    "Persentase": 100.0
   },
   {
     "Satuan Kerja": "Kecamatan Arut Utara - 7.01.0.00.0.00.04.0000",
@@ -1017,14 +1017,14 @@
     "Satuan Kerja": "Sekretariat DPRD - 4.02.0.00.0.00.01.0000",
     "Pagu Program": 19775727920.0,
     "Pagu Pengadaan": 8317783589.0,
-    "Paket Penyedia": 138.0,
-    "RUP Penyedia": 7967783589.0,
+    "Paket Penyedia": 134.0,
+    "RUP Penyedia": 7754663589.0,
     "Paket Swakelola": 2.0,
     "RUP Swakelola": 350000000.0,
-    "Total Paket Terumumkan": 140.0,
-    "Total RUP Terumumkan": 8317783589.0,
-    "Selisih RUP Terumumkan": 0.0,
-    "Persentase": 100.0
+    "Total Paket Terumumkan": 136.0,
+    "Total RUP Terumumkan": 8104663589.0,
+    "Selisih RUP Terumumkan": -213120000.0,
+    "Persentase": 97.43777897417475
   },
   {
     "Satuan Kerja": "Sekretariat Daerah - 4.01.0.00.0.00.01.0000",
