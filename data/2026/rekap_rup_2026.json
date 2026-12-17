@@ -263,14 +263,14 @@
     "Satuan Kerja": "Dinas Pendidikan dan Kebudayaan - 1.01.2.22.0.00.01.0000",
     "Pagu Program": 65656802754.0,
     "Pagu Pengadaan": 30934229421.0,
-    "Paket Penyedia": 312.0,
-    "RUP Penyedia": 10132254059.0,
+    "Paket Penyedia": 313.0,
+    "RUP Penyedia": 10162254059.0,
     "Paket Swakelola": 22.0,
     "RUP Swakelola": 9657550195.0,
-    "Total Paket Terumumkan": 334.0,
-    "Total RUP Terumumkan": 19789804254.0,
-    "Selisih RUP Terumumkan": -11144425167.0,
-    "Persentase": 63.973807088162026
+    "Total Paket Terumumkan": 335.0,
+    "Total RUP Terumumkan": 19819804254.0,
+    "Selisih RUP Terumumkan": -11114425167.0,
+    "Persentase": 64.07078703743348
   },
   {
     "Satuan Kerja": "Dinas Perhubungan - 2.15.0.00.0.00.01.0000",
@@ -1015,16 +1015,16 @@
   },
   {
     "Satuan Kerja": "Sekretariat DPRD - 4.02.0.00.0.00.01.0000",
-    "Pagu Program": 19775727920.0,
+    "Pagu Program": 19712760921.0,
     "Pagu Pengadaan": 8317783589.0,
-    "Paket Penyedia": 134.0,
-    "RUP Penyedia": 7754663589.0,
+    "Paket Penyedia": 138.0,
+    "RUP Penyedia": 7967783589.0,
     "Paket Swakelola": 2.0,
     "RUP Swakelola": 350000000.0,
-    "Total Paket Terumumkan": 136.0,
-    "Total RUP Terumumkan": 8104663589.0,
-    "Selisih RUP Terumumkan": -213120000.0,
-    "Persentase": 97.43777897417475
+    "Total Paket Terumumkan": 140.0,
+    "Total RUP Terumumkan": 8317783589.0,
+    "Selisih RUP Terumumkan": 0.0,
+    "Persentase": 100.0
   },
   {
     "Satuan Kerja": "Sekretariat Daerah - 4.01.0.00.0.00.01.0000",
