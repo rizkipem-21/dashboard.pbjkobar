@@ -262,28 +262,28 @@
   {
     "Satuan Kerja": "Dinas Pendidikan dan Kebudayaan - 1.01.2.22.0.00.01.0000",
     "Pagu Program": 65656802754.0,
-    "Pagu Pengadaan": 30934229421.0,
-    "Paket Penyedia": 313.0,
-    "RUP Penyedia": 10162254059.0,
+    "Pagu Pengadaan": 19882359354.0,
+    "Paket Penyedia": 310.0,
+    "RUP Penyedia": 10146191291.0,
     "Paket Swakelola": 22.0,
     "RUP Swakelola": 9657550195.0,
-    "Total Paket Terumumkan": 335.0,
-    "Total RUP Terumumkan": 19819804254.0,
-    "Selisih RUP Terumumkan": -11114425167.0,
-    "Persentase": 64.07078703743348
+    "Total Paket Terumumkan": 332.0,
+    "Total RUP Terumumkan": 19803741486.0,
+    "Selisih RUP Terumumkan": -78617868.0,
+    "Persentase": 99.60458481511057
   },
   {
     "Satuan Kerja": "Dinas Perhubungan - 2.15.0.00.0.00.01.0000",
-    "Pagu Program": 11128986601.0,
-    "Pagu Pengadaan": 10689556601.0,
+    "Pagu Program": 11192986601.0,
+    "Pagu Pengadaan": 5616917505.0,
     "Paket Penyedia": 82.0,
     "RUP Penyedia": 10689556601.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
     "Total Paket Terumumkan": 82.0,
     "Total RUP Terumumkan": 10689556601.0,
-    "Selisih RUP Terumumkan": 0.0,
-    "Persentase": 100.0
+    "Selisih RUP Terumumkan": 5072639096.0,
+    "Persentase": 190.3100159737881
   },
   {
     "Satuan Kerja": "Dinas Perikanan dan Ketahanan Pangan - 2.09.3.25.0.00.01.0000",
@@ -769,13 +769,13 @@
   {
     "Satuan Kerja": "Puskesmas Karang Mulya - 1.02.0.00.0.00.01.0016",
     "Pagu Program": 3011990502.0,
-    "Pagu Pengadaan": 1435595617.0,
-    "Paket Penyedia": 29.0,
-    "RUP Penyedia": 1435595617.0,
+    "Pagu Pengadaan": 1209866926.0,
+    "Paket Penyedia": 28.0,
+    "RUP Penyedia": 1209866926.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
-    "Total Paket Terumumkan": 29.0,
-    "Total RUP Terumumkan": 1435595617.0,
+    "Total Paket Terumumkan": 28.0,
+    "Total RUP Terumumkan": 1209866926.0,
     "Selisih RUP Terumumkan": 0.0,
     "Persentase": 100.0
   },
