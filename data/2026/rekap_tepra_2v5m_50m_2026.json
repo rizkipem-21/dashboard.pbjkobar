@@ -290,18 +290,18 @@
   {
     "Satuan Kerja": "DINAS PERHUBUNGAN - 2.15.0.00.0.00.01.0000",
     "Data Laporan_Paket": 2,
-    "Data Laporan_Pagu": 8410799140.0,
-    "Pemilihan_Paket": 1,
-    "Pemilihan_Pagu": 5040000000.0,
-    "Hasil_Paket": 1,
-    "Hasil_Pagu": 4988300000.0,
-    "Kontrak_Paket": 1,
-    "Kontrak_Pagu": 4988300000.0,
-    "SerahTerima_Paket": 1,
-    "SerahTerima_Pagu": 4988300000.0,
-    "Belum_Paket": 1,
-    "Belum_Pagu": 3370799140.0,
-    "Progres_Persen": 50.0
+    "Data Laporan_Pagu": 8474799140.0,
+    "Pemilihan_Paket": 0,
+    "Pemilihan_Pagu": 0.0,
+    "Hasil_Paket": 0,
+    "Hasil_Pagu": 0.0,
+    "Kontrak_Paket": 0,
+    "Kontrak_Pagu": 0.0,
+    "SerahTerima_Paket": 0,
+    "SerahTerima_Pagu": 0.0,
+    "Belum_Paket": 2,
+    "Belum_Pagu": 8474799140.0,
+    "Progres_Persen": 0.0
   },
   {
     "Satuan Kerja": "DINAS PERIKANAN DAN KETAHANAN PANGAN - 2.09.3.25.0.00.01.0000",
@@ -930,7 +930,7 @@
   {
     "Satuan Kerja": "RUMAH SAKIT UMUM DAERAH SULTAN IMANUDDIN - 1.02.0.00.0.00.01.0001",
     "Data Laporan_Paket": 36,
-    "Data Laporan_Pagu": 222983683038.0,
+    "Data Laporan_Pagu": 222717499656.0,
     "Pemilihan_Paket": 28,
     "Pemilihan_Pagu": 152646503000.0,
     "Hasil_Paket": 28,
@@ -940,7 +940,7 @@
     "SerahTerima_Paket": 0,
     "SerahTerima_Pagu": 0.0,
     "Belum_Paket": 8,
-    "Belum_Pagu": 70337180038.0,
+    "Belum_Pagu": 70070996656.0,
     "Progres_Persen": 77.8
   },
   {
@@ -994,17 +994,17 @@
   {
     "Satuan Kerja": "TOTAL KESELURUHAN",
     "Data Laporan_Paket": 56,
-    "Data Laporan_Pagu": 302947687091.0,
-    "Pemilihan_Paket": 40,
-    "Pemilihan_Pagu": 204008993938.0,
-    "Hasil_Paket": 40,
-    "Hasil_Pagu": 60461639135.0,
-    "Kontrak_Paket": 37,
-    "Kontrak_Pagu": 45352289135.0,
-    "SerahTerima_Paket": 1,
-    "SerahTerima_Pagu": 4988300000.0,
-    "Belum_Paket": 16,
-    "Belum_Pagu": 98938693153.0,
-    "Progres_Persen": 71.4
+    "Data Laporan_Pagu": 302745503709.0,
+    "Pemilihan_Paket": 39,
+    "Pemilihan_Pagu": 198968993938.0,
+    "Hasil_Paket": 39,
+    "Hasil_Pagu": 55473339135.0,
+    "Kontrak_Paket": 36,
+    "Kontrak_Pagu": 40363989135.0,
+    "SerahTerima_Paket": 0,
+    "SerahTerima_Pagu": 0.0,
+    "Belum_Paket": 17,
+    "Belum_Pagu": 103776509771.0,
+    "Progres_Persen": 69.6
   }
 ]

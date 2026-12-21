@@ -263,27 +263,27 @@
     "Satuan Kerja": "Dinas Pendidikan dan Kebudayaan - 1.01.2.22.0.00.01.0000",
     "Pagu Program": 65656802754.0,
     "Pagu Pengadaan": 19882359354.0,
-    "Paket Penyedia": 310.0,
-    "RUP Penyedia": 10146191291.0,
+    "Paket Penyedia": 312.0,
+    "RUP Penyedia": 10196021291.0,
     "Paket Swakelola": 22.0,
     "RUP Swakelola": 9657550195.0,
-    "Total Paket Terumumkan": 332.0,
-    "Total RUP Terumumkan": 19803741486.0,
-    "Selisih RUP Terumumkan": -78617868.0,
-    "Persentase": 99.60458481511057
+    "Total Paket Terumumkan": 334.0,
+    "Total RUP Terumumkan": 19853571486.0,
+    "Selisih RUP Terumumkan": -28787868.0,
+    "Persentase": 99.85520899462966
   },
   {
     "Satuan Kerja": "Dinas Perhubungan - 2.15.0.00.0.00.01.0000",
     "Pagu Program": 11192986601.0,
-    "Pagu Pengadaan": 5616917505.0,
+    "Pagu Pengadaan": 10753556601.0,
     "Paket Penyedia": 82.0,
-    "RUP Penyedia": 10689556601.0,
+    "RUP Penyedia": 10753556601.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
     "Total Paket Terumumkan": 82.0,
-    "Total RUP Terumumkan": 10689556601.0,
-    "Selisih RUP Terumumkan": 5072639096.0,
-    "Persentase": 190.3100159737881
+    "Total RUP Terumumkan": 10753556601.0,
+    "Selisih RUP Terumumkan": 0.0,
+    "Persentase": 100.0
   },
   {
     "Satuan Kerja": "Dinas Perikanan dan Ketahanan Pangan - 2.09.3.25.0.00.01.0000",
@@ -431,15 +431,15 @@
   {
     "Satuan Kerja": "Kecamatan Kotawaringin Lama - 7.01.0.00.0.00.03.0000",
     "Pagu Program": 1341067958.0,
-    "Pagu Pengadaan": 921696958.0,
-    "Paket Penyedia": 47.0,
-    "RUP Penyedia": 930463758.0,
+    "Pagu Pengadaan": 916736958.0,
+    "Paket Penyedia": 46.0,
+    "RUP Penyedia": 916736958.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
-    "Total Paket Terumumkan": 47.0,
-    "Total RUP Terumumkan": 930463758.0,
-    "Selisih RUP Terumumkan": 8766800.0,
-    "Persentase": 100.95115861280732
+    "Total Paket Terumumkan": 46.0,
+    "Total RUP Terumumkan": 916736958.0,
+    "Selisih RUP Terumumkan": 0.0,
+    "Persentase": 100.0
   },
   {
     "Satuan Kerja": "Kecamatan Kumai - 7.01.0.00.0.00.01.0000",
@@ -913,14 +913,14 @@
     "Satuan Kerja": "Puskesmas Sambi - 1.02.0.00.0.00.01.0018",
     "Pagu Program": 1035619046.0,
     "Pagu Pengadaan": 1035619046.0,
-    "Paket Penyedia": 16.0,
-    "RUP Penyedia": 267481353.0,
+    "Paket Penyedia": 26.0,
+    "RUP Penyedia": 297832157.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
-    "Total Paket Terumumkan": 16.0,
-    "Total RUP Terumumkan": 267481353.0,
-    "Selisih RUP Terumumkan": -768137693.0,
-    "Persentase": 25.82816085056821
+    "Total Paket Terumumkan": 26.0,
+    "Total RUP Terumumkan": 297832157.0,
+    "Selisih RUP Terumumkan": -737786889.0,
+    "Persentase": 28.758852799236756
   },
   {
     "Satuan Kerja": "Puskesmas Semanggang - 1.02.0.00.0.00.01.0015",
@@ -991,27 +991,27 @@
     "Satuan Kerja": "Rumah Sakit Umum Daerah Sultan Imanuddin - 1.02.0.00.0.00.01.0001",
     "Pagu Program": 164555000000.0,
     "Pagu Pengadaan": 93454644628.0,
-    "Paket Penyedia": 92.0,
-    "RUP Penyedia": 93454644628.0,
+    "Paket Penyedia": 95.0,
+    "RUP Penyedia": 92030596356.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
-    "Total Paket Terumumkan": 92.0,
-    "Total RUP Terumumkan": 93454644628.0,
-    "Selisih RUP Terumumkan": 0.0,
-    "Persentase": 100.0
+    "Total Paket Terumumkan": 95.0,
+    "Total RUP Terumumkan": 92030596356.0,
+    "Selisih RUP Terumumkan": -1424048272.0,
+    "Persentase": 98.47621455555421
   },
   {
     "Satuan Kerja": "Satuan Polisi Pamong Praja - 1.05.0.00.0.00.01.0000",
     "Pagu Program": 1512707870.0,
-    "Pagu Pengadaan": 1152144239.0,
+    "Pagu Pengadaan": 1512707870.0,
     "Paket Penyedia": 56.0,
-    "RUP Penyedia": 1028700867.0,
+    "RUP Penyedia": 1001135470.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
     "Total Paket Terumumkan": 56.0,
-    "Total RUP Terumumkan": 1028700867.0,
-    "Selisih RUP Terumumkan": -123443372.0,
-    "Persentase": 89.28577101534246
+    "Total RUP Terumumkan": 1001135470.0,
+    "Selisih RUP Terumumkan": -511572400.0,
+    "Persentase": 66.18167921609346
   },
   {
     "Satuan Kerja": "Sekretariat DPRD - 4.02.0.00.0.00.01.0000",
@@ -1028,16 +1028,16 @@
   },
   {
     "Satuan Kerja": "Sekretariat Daerah - 4.01.0.00.0.00.01.0000",
-    "Pagu Program": 25765478624.0,
-    "Pagu Pengadaan": 11868932023.0,
+    "Pagu Program": 23291678424.0,
+    "Pagu Pengadaan": 15082868862.0,
     "Paket Penyedia": 197.0,
     "RUP Penyedia": 11672040823.0,
     "Paket Swakelola": 3.0,
     "RUP Swakelola": 196891200.0,
     "Total Paket Terumumkan": 200.0,
     "Total RUP Terumumkan": 11868932023.0,
-    "Selisih RUP Terumumkan": 0.0,
-    "Persentase": 100.0
+    "Selisih RUP Terumumkan": -3213936839.0,
+    "Persentase": 78.69147528626176
   },
   {
     "Satuan Kerja": "Workshop dan Peralatan Konstruksi - 1.03.0.00.0.00.01.0002",
