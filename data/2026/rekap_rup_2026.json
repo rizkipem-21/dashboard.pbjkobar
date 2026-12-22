@@ -912,28 +912,28 @@
   {
     "Satuan Kerja": "Puskesmas Sambi - 1.02.0.00.0.00.01.0018",
     "Pagu Program": 1035619046.0,
-    "Pagu Pengadaan": 1035619046.0,
+    "Pagu Pengadaan": 297832157.0,
     "Paket Penyedia": 26.0,
     "RUP Penyedia": 297832157.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
     "Total Paket Terumumkan": 26.0,
     "Total RUP Terumumkan": 297832157.0,
-    "Selisih RUP Terumumkan": -737786889.0,
-    "Persentase": 28.758852799236756
+    "Selisih RUP Terumumkan": 0.0,
+    "Persentase": 100.0
   },
   {
     "Satuan Kerja": "Puskesmas Semanggang - 1.02.0.00.0.00.01.0015",
     "Pagu Program": 2520255100.0,
-    "Pagu Pengadaan": 630952250.0,
+    "Pagu Pengadaan": 650594750.0,
     "Paket Penyedia": 42.0,
     "RUP Penyedia": 650594750.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
     "Total Paket Terumumkan": 42.0,
     "Total RUP Terumumkan": 650594750.0,
-    "Selisih RUP Terumumkan": 19642500.0,
-    "Persentase": 103.11315158952203
+    "Selisih RUP Terumumkan": 0.0,
+    "Persentase": 100.0
   },
   {
     "Satuan Kerja": "Puskesmas Sungai Rangit - 1.02.0.00.0.00.01.0012",
@@ -1003,15 +1003,15 @@
   {
     "Satuan Kerja": "Satuan Polisi Pamong Praja - 1.05.0.00.0.00.01.0000",
     "Pagu Program": 1512707870.0,
-    "Pagu Pengadaan": 1512707870.0,
+    "Pagu Pengadaan": 1000655470.0,
     "Paket Penyedia": 56.0,
-    "RUP Penyedia": 1001135470.0,
+    "RUP Penyedia": 1000655470.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
     "Total Paket Terumumkan": 56.0,
-    "Total RUP Terumumkan": 1001135470.0,
-    "Selisih RUP Terumumkan": -511572400.0,
-    "Persentase": 66.18167921609346
+    "Total RUP Terumumkan": 1000655470.0,
+    "Selisih RUP Terumumkan": 0.0,
+    "Persentase": 100.0
   },
   {
     "Satuan Kerja": "Sekretariat DPRD - 4.02.0.00.0.00.01.0000",
@@ -1029,15 +1029,15 @@
   {
     "Satuan Kerja": "Sekretariat Daerah - 4.01.0.00.0.00.01.0000",
     "Pagu Program": 23291678424.0,
-    "Pagu Pengadaan": 15082868862.0,
+    "Pagu Pengadaan": 11868932023.0,
     "Paket Penyedia": 197.0,
     "RUP Penyedia": 11672040823.0,
     "Paket Swakelola": 3.0,
     "RUP Swakelola": 196891200.0,
     "Total Paket Terumumkan": 200.0,
     "Total RUP Terumumkan": 11868932023.0,
-    "Selisih RUP Terumumkan": -3213936839.0,
-    "Persentase": 78.69147528626176
+    "Selisih RUP Terumumkan": 0.0,
+    "Persentase": 100.0
   },
   {
     "Satuan Kerja": "Workshop dan Peralatan Konstruksi - 1.03.0.00.0.00.01.0002",
