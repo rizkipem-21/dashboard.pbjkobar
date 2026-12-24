@@ -196,16 +196,16 @@
   },
   {
     "Satuan Kerja": "Dinas Pekerjaan Umum dan Penataan Ruang - 1.03.0.00.0.00.01.0000",
-    "Pagu Program": 109450736457.0,
-    "Pagu Pengadaan": 108830596892.0,
+    "Pagu Program": 109450734457.0,
+    "Pagu Pengadaan": 27041863671.0,
     "Paket Penyedia": 413.0,
     "RUP Penyedia": 108797096892.0,
     "Paket Swakelola": 1.0,
     "RUP Swakelola": 33500000.0,
     "Total Paket Terumumkan": 414.0,
     "Total RUP Terumumkan": 108830596892.0,
-    "Selisih RUP Terumumkan": 0.0,
-    "Persentase": 100.0
+    "Selisih RUP Terumumkan": 81788733221.0,
+    "Persentase": 402.45227997621765
   },
   {
     "Satuan Kerja": "Dinas Pemadam Kebakaran dan Penyelamatan - 1.05.0.00.0.00.03.0000",
@@ -288,28 +288,28 @@
   {
     "Satuan Kerja": "Dinas Perikanan dan Ketahanan Pangan - 2.09.3.25.0.00.01.0000",
     "Pagu Program": 8622724068.0,
-    "Pagu Pengadaan": 7906705067.0,
+    "Pagu Pengadaan": 7906605068.0,
     "Paket Penyedia": 122.0,
-    "RUP Penyedia": 7906623068.0,
+    "RUP Penyedia": 7906605068.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
     "Total Paket Terumumkan": 122.0,
-    "Total RUP Terumumkan": 7906623068.0,
-    "Selisih RUP Terumumkan": -81999.0,
-    "Persentase": 99.99896291819026
+    "Total RUP Terumumkan": 7906605068.0,
+    "Selisih RUP Terumumkan": 0.0,
+    "Persentase": 100.0
   },
   {
     "Satuan Kerja": "Dinas Perindustrian, Perdagangan, Koperasi, Usaha Kecil dan Menengah - 2.17.3.30.3.31.01.0000",
     "Pagu Program": 12023648326.0,
-    "Pagu Pengadaan": 11165380839.0,
+    "Pagu Pengadaan": 5579913725.0,
     "Paket Penyedia": 125.0,
     "RUP Penyedia": 11165380839.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
     "Total Paket Terumumkan": 125.0,
     "Total RUP Terumumkan": 11165380839.0,
-    "Selisih RUP Terumumkan": 0.0,
-    "Persentase": 100.0
+    "Selisih RUP Terumumkan": 5585467114.0,
+    "Persentase": 200.09952463915562
   },
   {
     "Satuan Kerja": "Dinas Perpustakaan dan Kearsipan - 2.23.2.24.0.00.01.0000",
@@ -432,10 +432,10 @@
     "Satuan Kerja": "Kecamatan Kotawaringin Lama - 7.01.0.00.0.00.03.0000",
     "Pagu Program": 1341067958.0,
     "Pagu Pengadaan": 916736958.0,
-    "Paket Penyedia": 46.0,
-    "RUP Penyedia": 916736958.0,
-    "Paket Swakelola": 0.0,
-    "RUP Swakelola": 0.0,
+    "Paket Penyedia": 45.0,
+    "RUP Penyedia": 758361958.0,
+    "Paket Swakelola": 1.0,
+    "RUP Swakelola": 158375000.0,
     "Total Paket Terumumkan": 46.0,
     "Total RUP Terumumkan": 916736958.0,
     "Selisih RUP Terumumkan": 0.0,
