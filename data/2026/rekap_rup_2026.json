@@ -197,15 +197,15 @@
   {
     "Satuan Kerja": "Dinas Pekerjaan Umum dan Penataan Ruang - 1.03.0.00.0.00.01.0000",
     "Pagu Program": 109450734457.0,
-    "Pagu Pengadaan": 27041863671.0,
+    "Pagu Pengadaan": 108830596892.0,
     "Paket Penyedia": 413.0,
     "RUP Penyedia": 108797096892.0,
     "Paket Swakelola": 1.0,
     "RUP Swakelola": 33500000.0,
     "Total Paket Terumumkan": 414.0,
     "Total RUP Terumumkan": 108830596892.0,
-    "Selisih RUP Terumumkan": 81788733221.0,
-    "Persentase": 402.45227997621765
+    "Selisih RUP Terumumkan": 0.0,
+    "Persentase": 100.0
   },
   {
     "Satuan Kerja": "Dinas Pemadam Kebakaran dan Penyelamatan - 1.05.0.00.0.00.03.0000",
@@ -990,15 +990,15 @@
   {
     "Satuan Kerja": "Rumah Sakit Umum Daerah Sultan Imanuddin - 1.02.0.00.0.00.01.0001",
     "Pagu Program": 164555000000.0,
-    "Pagu Pengadaan": 93454644628.0,
+    "Pagu Pengadaan": 92030596356.0,
     "Paket Penyedia": 95.0,
     "RUP Penyedia": 92030596356.0,
     "Paket Swakelola": 0.0,
     "RUP Swakelola": 0.0,
     "Total Paket Terumumkan": 95.0,
     "Total RUP Terumumkan": 92030596356.0,
-    "Selisih RUP Terumumkan": -1424048272.0,
-    "Persentase": 98.47621455555421
+    "Selisih RUP Terumumkan": 0.0,
+    "Persentase": 100.0
   },
   {
     "Satuan Kerja": "Satuan Polisi Pamong Praja - 1.05.0.00.0.00.01.0000",
