@@ -24,7 +24,19 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__fil
 tahun_n  = datetime.now().year       
 tahun_n1 = tahun_n - 1               
 tahun_n2 = tahun_n - 2               
-daftar_tahun = [tahun_n, tahun_n1, tahun_n2]
+def baca_tahun_aktif():
+    """Daftar tahun dari download_json.py (n+1 ikut bila datanya sudah ada). File tidak ada/kedaluwarsa -> n, n-1, n-2"""
+    standar = [tahun_n, tahun_n - 1, tahun_n - 2]
+    try:
+        with open(os.path.join(BASE_DIR, 'scripts', 'induk', 'tahun_aktif.json'), 'r', encoding='utf-8') as f:
+            info = json.load(f)
+        if info.get('tahun_n1') == tahun_n + 1 and info.get('aktif_n1'):
+            return [tahun_n + 1] + standar
+    except Exception:
+        pass
+    return standar
+
+daftar_tahun = baca_tahun_aktif()
 
 LOG_DIR = os.path.join(BASE_DIR, 'logs', 'rup')
 os.makedirs(LOG_DIR, exist_ok=True)
@@ -98,6 +110,59 @@ def get_file_path(data_dir, base_name, tahun):
     if os.path.exists(legacy_path): return legacy_path
     return legacy_path 
 
+tahun_cadangan = []
+
+def rekap_dari_cadangan(tahun, data_dir, df_master, df_program, df_struktur):
+    """Rekap dari data dashboard. Mengembalikan None bila cadangan kosong/tidak sesuai"""
+    path = os.path.join(data_dir, f"v1_dashboard_rup_table_{tahun}.json")
+    df = pd.DataFrame(load_json_local(path))
+    kolom_wajib = {'nama_satker', 'cara_pengadaan', 'total_nilai', 'kode_rup', 'tahun_anggaran'}
+    if df.empty or not kolom_wajib.issubset(df.columns):
+        return None
+
+    df = df[df['tahun_anggaran'].astype(str) == str(tahun)].drop_duplicates(subset='kode_rup').copy()
+    df['Satuan Kerja'] = df['nama_satker'].astype(str).str.strip()
+    df['total_nilai'] = pd.to_numeric(df['total_nilai'], errors='coerce').fillna(0)
+    df['cara'] = df['cara_pengadaan'].astype(str).str.strip().str.lower()
+    df = df[df['cara'].isin(['penyedia', 'swakelola'])]
+    if df.empty:
+        return None
+
+    hasil = pd.DataFrame({'Satuan Kerja': sorted(df['Satuan Kerja'].unique())})
+    for jenis in ['Penyedia', 'Swakelola']:
+        grup = df[df['cara'] == jenis.lower()].groupby('Satuan Kerja')['total_nilai']
+        hasil[f'Paket {jenis}'] = pd.to_numeric(hasil['Satuan Kerja'].map(grup.count())).fillna(0).astype(int)
+        hasil[f'RUP {jenis}'] = pd.to_numeric(hasil['Satuan Kerja'].map(grup.sum())).fillna(0)
+
+    # Pagu diambil dari file resmi bila ada, bila tidak ada dibiarkan kosong
+    hasil['Pagu Program'] = float('nan')
+    hasil['Pagu Pengadaan'] = float('nan')
+    if {'kd_satker', 'kd_satker_str', 'tahun_aktif'}.issubset(df_master.columns):
+        master = df_master[df_master['tahun_aktif'].astype(str).str.contains(str(tahun), na=False)]
+        peta = dict(zip(master['kd_satker_str'].astype(str).str.strip(), pd.to_numeric(master['kd_satker'], errors='coerce')))
+        kd = hasil['Satuan Kerja'].str.rsplit(' - ', n=1).str[-1].str.strip().map(peta)
+
+        if {'kd_satker', 'nama_program', 'pagu_program'}.issubset(df_program.columns):
+            kolom_ada = [c for c in ['kd_satker', 'nama_program', 'kd_program'] if c in df_program.columns]
+            prog = df_program.drop_duplicates(subset=kolom_ada)
+            prog = prog[~prog['nama_program'].astype(str).str.contains(r'( M$|\(M\)$)', regex=True)]
+            total = pd.to_numeric(prog['pagu_program'], errors='coerce').groupby(pd.to_numeric(prog['kd_satker'], errors='coerce')).sum()
+            hasil['Pagu Program'] = pd.to_numeric(kd.map(total))
+
+        if {'kd_satker', 'belanja_pengadaan'}.issubset(df_struktur.columns):
+            total = pd.to_numeric(df_struktur['belanja_pengadaan'], errors='coerce').groupby(pd.to_numeric(df_struktur['kd_satker'], errors='coerce')).sum()
+            hasil['Pagu Pengadaan'] = pd.to_numeric(kd.map(total))
+
+    hasil['Total RUP Terumumkan'] = hasil['RUP Penyedia'] + hasil['RUP Swakelola']
+    hasil['Total Paket Terumumkan'] = hasil['Paket Penyedia'] + hasil['Paket Swakelola']
+    hasil['Selisih RUP Terumumkan'] = hasil['Total RUP Terumumkan'] - hasil['Pagu Pengadaan']
+    pagu = hasil['Pagu Pengadaan']
+    hasil['Persentase'] = (hasil['Total RUP Terumumkan'] / pagu.replace(0, float('nan')) * 100).mask(pagu == 0, 0)
+
+    return hasil[['Satuan Kerja', 'Pagu Program', 'Pagu Pengadaan', 'Paket Penyedia', 'RUP Penyedia',
+                  'Paket Swakelola', 'RUP Swakelola', 'Total Paket Terumumkan', 'Total RUP Terumumkan',
+                  'Selisih RUP Terumumkan', 'Persentase']]
+
 def process_tahun(tahun):
     log_print(f"\n--- MEMPROSES DATA TAHUN {tahun} ---")
     data_dir = os.path.join(BASE_DIR, 'data', str(tahun))
@@ -114,7 +179,17 @@ def process_tahun(tahun):
     df_program   = pd.DataFrame(load_json_local(s_program))
     df_struktur  = pd.DataFrame(load_json_local(s_struktur))
 
-    if df_master.empty: 
+    if df_penyedia.empty and df_swakelola.empty:
+        df_cadangan = rekap_dari_cadangan(tahun, data_dir, df_master, df_program, df_struktur)
+        if df_cadangan is not None:
+            log_print(f"Data terumumkan kosong. Tahun {tahun} memakai data cadangan.")
+            tahun_cadangan.append(tahun)
+            return simpan_rekap(df_cadangan, tahun, data_dir)
+        if os.path.exists(os.path.join(data_dir, f"rekap_rup_{tahun}.json")):
+            log_print(f"Data resmi dan cadangan kosong. Rekap lama tahun {tahun} dipertahankan.")
+            return 0
+
+    if df_master.empty:
         log_print(f"Data Master kosong. Melewati tahun {tahun}.")
         return 0
 
@@ -188,9 +263,13 @@ def process_tahun(tahun):
                     'Selisih RUP Terumumkan', 'Persentase']]
     df_final = df_final.sort_values('Satuan Kerja').reset_index(drop=True)
 
+    return simpan_rekap(df_final, tahun, data_dir)
+
+def simpan_rekap(df_final, tahun, data_dir):
     output_json = os.path.join(data_dir, f"rekap_rup_{tahun}.json")
     with open(output_json, "w", encoding="utf-8") as f:
-        json.dump(df_final.to_dict(orient='records'), f, ensure_ascii=False, indent=2)
+        data_json = df_final.astype(object).where(df_final.notna(), None).to_dict(orient='records')
+        json.dump(data_json, f, ensure_ascii=False, indent=2)
 
     tgl = datetime.now().strftime('%Y-%m-%d')
     nama_file_history = f"Rekap RUP Tahun {tahun} ({tgl}).xlsx"
@@ -239,12 +318,12 @@ if __name__ == "__main__":
     peringatan = []
     for t in daftar_tahun:
         output_json_cek = os.path.join(BASE_DIR, 'data', str(t), f'rekap_rup_{t}.json')
-        if t != tahun_n and os.path.exists(output_json_cek):
+        if t < tahun_n and os.path.exists(output_json_cek):
             log_print(f"\n[SKIP] Tahun {t} sudah ada (final).")
             continue
         hasil = process_tahun(t)
-        if hasil == 0:
-            peringatan.append(f"• Tahun {t}: data master kosong, tahun dilewati (hasil lama dipertahankan)")
+        if hasil == 0 and t <= tahun_n:
+            peringatan.append(f"• Tahun {t}: data tidak tersedia, tahun dilewati (hasil lama dipertahankan bila ada)")
 
     with open(os.path.join(BASE_DIR, "data", "last-update-rup.txt"), "w", encoding='utf-8') as f:
         f.write(get_waktu_indonesia())
@@ -272,6 +351,8 @@ if __name__ == "__main__":
         pesan += f"📊 RINGKASAN EKSEKUSI:\n{info_tambahan}🔹 Generate RUP: Selesai\n\n"
     else:
         pesan = f"✅ UPDATE RUP HARIAN SELESAI ✅\n\nSeluruh proses ekstraksi dan generate data berhasil.\n\n📊 RINGKASAN EKSEKUSI:\n{info_tambahan}🔹 Generate RUP: Selesai\n\n"
+    if tahun_cadangan:
+        pesan += "".join(f"ℹ️ Tahun {t} memakai data cadangan\n" for t in tahun_cadangan) + "\n"
     pesan += f"⏱ Durasi Total: {durasi_str}\n📅 Waktu: {get_waktu_indonesia()}"
     kirim_telegram_aman(pesan)
 
