@@ -110,6 +110,14 @@ def get_file_path(data_dir, base_name, tahun):
     if os.path.exists(legacy_path): return legacy_path
     return legacy_path 
 
+def cadangan_boleh(tahun):
+    """n+1 selalu boleh, tahun n hanya Januari-Februari"""
+    return tahun == tahun_n + 1 or (tahun == tahun_n and datetime.now().month <= 2)
+
+def sudah_final(tahun):
+    """n-1 masih diproses selama Januari, tahun yang lebih lama sudah final"""
+    return tahun < tahun_n - 1 or (tahun == tahun_n - 1 and datetime.now().month > 1)
+
 tahun_cadangan = []
 
 def rekap_dari_cadangan(tahun, data_dir, df_master, df_program, df_struktur):
@@ -223,8 +231,8 @@ def ambil_pagu_dashboard(kode_satker, tahun, data_dir):
     return cache, gagal
 
 def lengkapi_pagu(df_final, tahun, data_dir):
-    """Isi Pagu Pengadaan yang kosong/0 dari dashboard (hanya tahun n+1)"""
-    if tahun <= tahun_n:
+    """Isi Pagu Pengadaan yang kosong/0 dari dashboard (n+1, atau tahun yang memakai cadangan RUP)"""
+    if not (tahun > tahun_n or tahun in tahun_cadangan):
         return df_final
     df = df_final.copy()
     for col in ['Pagu Pengadaan', 'Selisih RUP Terumumkan', 'Persentase']:
@@ -265,8 +273,8 @@ def process_tahun(tahun):
     df_program   = pd.DataFrame(load_json_local(s_program))
     df_struktur  = pd.DataFrame(load_json_local(s_struktur))
 
-    if tahun >= tahun_n and df_penyedia.empty and df_swakelola.empty:
-        df_cadangan = rekap_dari_cadangan(tahun, data_dir, df_master, df_program, df_struktur) if tahun > tahun_n else None
+    if df_penyedia.empty and df_swakelola.empty:
+        df_cadangan = rekap_dari_cadangan(tahun, data_dir, df_master, df_program, df_struktur) if cadangan_boleh(tahun) else None
         if df_cadangan is not None:
             log_print(f"Data terumumkan kosong. Tahun {tahun} memakai data cadangan.")
             tahun_cadangan.append(tahun)
@@ -405,7 +413,7 @@ if __name__ == "__main__":
     peringatan = []
     for t in daftar_tahun:
         output_json_cek = os.path.join(BASE_DIR, 'data', str(t), f'rekap_rup_{t}.json')
-        if t < tahun_n and os.path.exists(output_json_cek):
+        if sudah_final(t) and os.path.exists(output_json_cek):
             log_print(f"\n[SKIP] Tahun {t} sudah ada (final).")
             continue
         hasil = process_tahun(t)
